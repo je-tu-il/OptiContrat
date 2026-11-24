@@ -2,8 +2,13 @@
 <html lang="fr" class="dark">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>OptiContrat — Interface Pro-Grade</title>
     <script src="https://cdn.tailwindcss.com"></script>
+<style>
+h1 { font-size: clamp(1.25rem, 4vw, 1.85rem); letter-spacing: -.04em; text-wrap: balance; }
+:where(button, a, input, select, textarea):focus-visible { outline: 2px solid #aed8ff; outline-offset: 3px; }
+</style>
 </head>
 <body class="bg-slate-950 text-slate-100 min-h-screen p-8 flex flex-col items-center justify-center">
     <div class="max-w-xl w-full bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-2xl space-y-4">
